@@ -54,3 +54,6 @@ Decentralized AI means nothing if the local node is fragile. WAKE Engine V6 impl
 ## License
 
 All rights reserved by ForgeFront Systems.
+
+## Repository Operations Template
+This repository follows the standard operating files: STATUS.md, ROADMAP.md, CHANGELOG.md, CONTRIBUTING.md, SECURITY.md, GOVERNANCE.md, and REPO_TEMPLATE.md.
